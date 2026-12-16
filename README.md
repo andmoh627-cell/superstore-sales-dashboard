@@ -2,7 +2,7 @@
 
 A Power BI project that cleans and visualizes US Superstore sales, profit, and shipping data from 2014 to 2017.
 
-[IMAGE_FILENAME]
+[38fc82b9-6dc3-4830-a225-5fe394b691b6.jpeg]
 
 ## Dataset
 
