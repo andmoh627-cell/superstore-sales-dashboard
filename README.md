@@ -36,5 +36,5 @@ A Power BI project that cleans and visualizes US Superstore sales, profit, and s
 ```text
 ├── Sample - Superstore.csv
 ├── Superstore-Sales-Dashboard.zip
-├── IMAGE_FILENAME
+├── 38fc82b9-6dc3-4830-a225-5fe394b691b6.jpeg
 └── README.md
